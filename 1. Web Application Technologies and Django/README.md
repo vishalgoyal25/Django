@@ -67,4 +67,4 @@ This first course in the **Django for Everybody Specialization** establishes the
 
 ## Folder Contents
 
-> *Notes, exercises, and starter Django projects for Course 1 will be added here as I progress through the modules.*
+- [`mysite/`](./mysite) — Starter Django project with `home` (root `/` view) and `polls` (`/polls/` view) apps.
