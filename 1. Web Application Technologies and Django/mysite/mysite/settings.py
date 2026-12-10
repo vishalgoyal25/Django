@@ -55,6 +55,7 @@ INSTALLED_APPS = [
     "django.contrib.staticfiles",
     "home",
     "polls",
+    # "polls.apps.PollsConfig",
 ]
 
 MIDDLEWARE = [
